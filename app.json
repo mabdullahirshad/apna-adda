@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFD11A",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.apnaadda.app",
+      "permissions": [
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ],
+      "blockedPermissions": [
+        "android.permission.CAMERA",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
+      "versionCode": 12
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.apnaadda.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Apna Adda ko doston se voice chat ke liye mic chahiye.",
+        "NSPhotoLibraryUsageDescription": "Apna Adda ko tumhari profile picture ke liye gallery chahiye."
+      }
+    },
+    "plugins": [
+      [
+        "@config-plugins/react-native-webrtc",
+        {
+          "microphonePermission": "Apna Adda ko doston se voice chat ke liye mic chahiye."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Apna Adda ko tumhari profile picture ke liye gallery chahiye."
+        }
+      ],
+      "expo-screen-orientation"
+    ],
+    "name": "Apna Adda",
+    "orientation": "default",
+    "slug": "apna-adda",
+    "splash": {
+      "backgroundColor": "#FFD11A",
+      "image": "./assets/splash.png",
+      "resizeMode": "contain"
+    },
+    "userInterfaceStyle": "automatic",
+    "version": "1.0.11",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "owner": "abdullahirshad1",
+    "extra": {
+      "eas": {
+        "projectId": "b89b86f2-5b9d-4821-b403-622577b0781b"
+      }
+    }
+  }
+}
